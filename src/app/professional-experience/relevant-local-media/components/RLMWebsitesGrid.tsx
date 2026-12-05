@@ -4,6 +4,15 @@ import RLMProjCard from "../../../components/reusable/RLMProjCard";
 export default function RLMWebsitesGrid() {
     return (
         <LoadMoreGrid>
+            {/*
+            <RLMProjCard
+                title="Your Way Burrito Bowlz & Taco - Estero, FL"
+                url="https://yourwayburrito.wpenginepowered.com/"
+                techList="WordPress, Elementor, HTML, CSS, JavaScript"
+            >
+                <p className="description">This website is not yet live as of December 9th, 2026.</p>
+            </RLMProjCard>
+            */}
             <RLMProjCard
                 title="Crimson Liquors - Everett, MA"
                 url="https://crimsonliquors.wpenginepowered.com/"
@@ -28,10 +37,10 @@ export default function RLMWebsitesGrid() {
             </RLMProjCard>
             <RLMProjCard
                 title="Thelma's Kitchen - Bronx, New York"
-                url=""
+                url="https://thelmakitchen.wpenginepowered.com/"
                 techList="WordPress, Elementor, CSS"
             >
-                <p className="description">This website is not yet live as of September 28th, 2026.</p>
+                <p className="description">This website is not yet live as of December 7th, 2026.</p>
             </RLMProjCard>
             */}
             <RLMProjCard
@@ -60,7 +69,7 @@ export default function RLMWebsitesGrid() {
                 url="https://lostresamigotaqueria.com"
                 techList="WordPress, Elementor, CSS"
             >
-                <p className="description">This website has been live as of September 28th, 2026.</p>
+                <p className="description">This website went live on September 28th, 2026.</p>
             </RLMProjCard>
             <RLMProjCard
                 title="Nelson Cheese & Deli - St Paul, MN"
@@ -81,14 +90,14 @@ export default function RLMWebsitesGrid() {
                 url="https://dynamocollects.com/"
                 techList="WordPress, Elementor, CSS"
             >
-                <p className="description">This website has been live as of September 11th, 2026.</p>
+                <p className="description">This website went live on September 11th, 2026.</p>
             </RLMProjCard>
             <RLMProjCard
                 title="Ocoee Region Builders Association (ORBA) - Cleveland, TN"
                 url="https://orbatn.com/"
                 techList="WordPress, Elementor, HTML, CSS"
             >
-                <p className="description">This website has been live as of November 4th, 2026.</p>
+                <p className="description">This website went live on November 4th, 2026.</p>
             </RLMProjCard>
             <RLMProjCard
                 title="Taco Vazquez - Fort Myers, FL"
@@ -116,14 +125,14 @@ export default function RLMWebsitesGrid() {
                 url="https://kacerentals.com/"
                 techList="WordPress, Elementor, HTML, CSS"
             >
-                <p className="description">This website has been live as of August 24, 2026.</p>
+                <p className="description">This website went live on August 24, 2026.</p>
             </RLMProjCard>
             <RLMProjCard
                 title="Kace Construction & Developments - Cleveland, TN"
                 url="https://kaceconstruction.com/"
                 techList="WordPress, Elementor, HTML, CSS"
             >
-                <p className="description">This website has been live as of August 19, 2026.</p>
+                <p className="description">This website went live on August 19, 2026.</p>
             </RLMProjCard>
             <RLMProjCard
                 title="Larry Pro Complete Home Renovation"
@@ -179,14 +188,14 @@ export default function RLMWebsitesGrid() {
                 url="https://cmcpilates.com"
                 techList="WordPress, Elementor, CSS"
             >
-                <p className="description">This website has been live as of May 27th, 2026.</p>
+                <p className="description">This website went live on May 27th, 2026.</p>
             </RLMProjCard>
             <RLMProjCard
                 title="Charleston Movement Co. Physical Therapy - Charlston, SC"
                 url="https://charlestonmovementco.com"
                 techList="WordPress, Elementor, HTML, CSS"
             >
-                <p className="description">This website has been live as of May 27th, 2026.</p>
+                <p className="description">This website went live on May 27th, 2026.</p>
             </RLMProjCard>
             <RLMProjCard
                 title="US BanCard Merchant Services - Brentwood, TN"
